@@ -1,0 +1,5 @@
+# This would help me access the board 
+sudo picocom -b 115200 /dev/ttyUSB2
+
+# Copying the binries from host to target device 
+scp build/Testing root@192.168.1.10:/root/anurag
