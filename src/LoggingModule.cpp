@@ -93,7 +93,7 @@ namespace HoverBoard
 			return std::string( &buf[0] );
 		}
 #endif
-		CEP_LOG_ERROR( "Could not get string for errno: " + std::to_string( lastError ) );
+		HVBOARD_LOG_ERROR( "Could not get string for errno: " + std::to_string( lastError ) );
 		return std::to_string( lastError );
 	}
 }

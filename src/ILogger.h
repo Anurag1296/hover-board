@@ -1,4 +1,4 @@
-#pregma once 
+#pragma once 
 
 #include <cstdint> 
 #include "LogLevel.h"

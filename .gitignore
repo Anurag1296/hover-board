@@ -1,0 +1,45 @@
+# Ignore CMake build directory 
+build*/
+
+#Ignore VS Code settings 
+.vscode/
+
+# Compiled object files
+*.o
+*.obj
+*.lo
+*.la
+*.al
+*.libs
+*.so
+*.so.*
+*.a
+*.lib
+*.dll
+*.exe
+*.out
+tags
+*.swn
+host/
+# Generated Makefiles and CMake files
+CMakeCache.txt
+CMakeFiles/
+Makefile
+cmake_install.cmake
+install_manifest.txt
+dev
+output
+CMakeLists_tnt_.txt
+cca.log
+# Backup and temp files
+*~
+*.swp
+*.bak
+.idea/*
+# Toolchain file override
+toolchain-arm.cmake-newone
+
+~                                                                                                                                     
+~                                                                                                                                     
+~                                                                                                                                     
+~                                

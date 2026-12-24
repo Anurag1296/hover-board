@@ -1,0 +1,3 @@
+#pragma once
+
+#define CCA_VERSION "@PROJECT_VERSION@"

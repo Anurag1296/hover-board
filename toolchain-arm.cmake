@@ -21,16 +21,24 @@ set(CMAKE_ASM_FLAGS_INIT "-mcpu=cortex-a53")
 
 set(CMAKE_EXE_LINKER_FLAGS_INIT		"-static-libstdc++ -static-libgcc")
 
+set(BOOST_ROOT			"/home/anuragm/Documents/hero/cross-compile/boost_1_84_0/install-xArm64")
+set(Boost_DIR 			"${BOOST_ROOT}/lib/cmake/Boost-1.84.0")
 
-set(CMAKE_FIND_ROOT_PATH "${CMAKE_SYSROOT}")
+list(APPEND CMAKE_PREFIX_PATH	"${BOOST_ROOT}")
+
+set(CMAKE_FIND_ROOT_PATH
+    "${CMAKE_SYSROOT}"
+    "${BOOST_ROOT}"
+)
+
 
 set(CMAKE_FIND_ROOT_PATH_MODE_PROGRAM NEVER)
 set(CMAKE_FIND_ROOT_PATH_MODE_LIBRARY ONLY)
 set(CMAKE_FIND_ROOT_PATH_MODE_INCLUDE ONLY)
 set(CMAKE_FIND_ROOT_PATH_MODE_PACKAGE ONLY)
 
-set(BOOST_ROOT			"/home/anuragm/Documents/hero/cross-compile/boost_1_84_0/install-xArm64")
-set(Boost_INCLUDE_DIR           "${BOOST_ROOT}/include/")
-set(Boost_LIBRARY               "${BOOST_ROOT}/lib")
+
+SET(ZLIB_LIBRARY 		"/home/anuragm/Documents/hero/cross-compile/zlib/install-xArm64/lib/libz.a")
+set(ZLIB_INCLUDE_DIR 		"/home/anuragm/Documents/hero/cross-compile/zlib/install-xArm64/include")
 
 

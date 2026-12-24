@@ -3,7 +3,6 @@
  */
 #include "FileLogger.h"
 
-#include "CepVersion.h"
 #include <iostream>
 #include <sys/syscall.h>
 #include <cstdint>
