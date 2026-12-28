@@ -85,7 +85,7 @@ namespace HoverBoard
 				(logEntry) ); \
 	} while(0)
 
-#define HVBOARD_LOG__WARN(logEntry) \
+#define HVBOARD_LOG_WARN(logEntry) \
 	do { \
 		constexpr const char* shortFileName = HoverBoard::xGetShortFileName(__FILE__); \
 		HoverBoard::LoggingModule::vLog( \
@@ -96,7 +96,7 @@ namespace HoverBoard
 				(logEntry) ); \
 	} while(0)
 
-#define HVBOARD_LOG__ERROR(logEntry) \
+#define HVBOARD_LOG_ERROR(logEntry) \
 	do { \
 		constexpr const char* shortFileName = HoverBoard::xGetShortFileName(__FILE__); \
 		HoverBoard::LoggingModule::vLog( \
@@ -107,7 +107,7 @@ namespace HoverBoard
 				(logEntry) ); \
 	} while(0)
 
-#define HVBOARD_LOG__TRACE(logEntry) \
+#define HVBOARD_LOG_TRACE(logEntry) \
 	do { \
 		constexpr const char* shortFileName = HoverBoard::xGetShortFileName(__FILE__); \
 		HoverBoard::LoggingModule::vLog( \
@@ -118,7 +118,7 @@ namespace HoverBoard
 				(logEntry) ); \
 	} while(0)
 
-#define HVBOARD_LOG__DEBUG(logEntry) \
+#define HVBOARD_LOG_DEBUG(logEntry) \
 	do { \
 		constexpr const char* shortFileName = HoverBoard::xGetShortFileName(__FILE__); \
 		HoverBoard::LoggingModule::vLog( \

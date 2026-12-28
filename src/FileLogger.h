@@ -4,6 +4,7 @@
 
 #pragma once
 
+#include "version_info.h.in"
 #include "ILogger.h"
 #include "LogLevel.h"
 #include "Clock.h"

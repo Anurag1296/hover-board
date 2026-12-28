@@ -14,7 +14,7 @@ namespace HoverBoard
 					mLogLevel level, 
 					const std::string &filename,
 					const uint32_t lineNumber,
-					const std::string &function;
+					const std::string &function,
 					const std::string &logEntry) = 0; 
 			virtual void vFlush() = 0; 
 	};
